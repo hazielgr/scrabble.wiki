@@ -10,6 +10,6 @@
 
 **Daniel Núñez Murillo**
 
-**Haziel Gudiño Rovira **
+**Haziel Gudiño Rovira**
 
-**Victoria Ruiz Vargas **
+**Victoria Ruiz Vargas**
