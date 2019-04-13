@@ -1,10 +1,10 @@
-**Instituto tecnologico de Costa Rica**
+**Instituto Tecnológico de Costa Rica**
 
-**Algoritmos y estructuras de datos**
+**Algoritmos y Estructuras de Datos**
 
-**Proyecto 1 Scrabble**
+**Proyecto I: Scrabble**
 
-**Profesor Isaac Ramirez Herrera**
+**Profesor Isaac Ramírez Herrera**
 
 **Abigail Abarca Brenes**
 
