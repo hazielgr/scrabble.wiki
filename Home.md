@@ -4,10 +4,12 @@
 
 **Proyecto 1 Scrabble**
 
-**Abigail Abarca**
+**Profesor Isaac Ramirez Herrera**
 
-**Daniel Núñez**
+**Abigail Abarca Brenes**
 
-**Haziel Rovira**
+**Daniel Núñez Murillo**
 
-**Victoria Vargas**
+**Haziel Gudiño Rovira **
+
+**Victoria Ruiz Vargas **
